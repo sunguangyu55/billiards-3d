@@ -1,5 +1,13 @@
 # 极夜台球 · MIDNIGHT BILLIARDS
 
+**[打开游戏](https://sunguangyu55.github.io/midnight-billiards/)** · [体验一杆三进](https://sunguangyu55.github.io/midnight-billiards/#trick=1) · [体验凌空越障](https://sunguangyu55.github.io/midnight-billiards/#trick=2)
+
+手机扫码或电脑点击上方链接即可开打，无需登录。约战时在游戏内选择 **好友联机 → 公网直连 → 创建房间**，把房间邀请链接或二维码发给好友。好友点「加入房间」入座。两边都要保持游戏页面打开。
+
+<a href="https://sunguangyu55.github.io/midnight-billiards/"><img src="output/previews/play-qr.png" width="156" height="156" alt="手机扫码打开极夜台球首页"></a>
+
+上方二维码打开游戏首页。要加入指定房间，请使用房主建房后生成的邀请二维码。
+
 一款适合电脑和触屏的 3D 台球游戏。自由练习打开就是一张已摆好的中八台，按一次空格或点「击球」即可打进第一球。点「开新局」选择正式对局。游戏需要 WebGL 2。
 
 ![极夜台球的夜景球房与中八球台](output/previews/club.jpg)
@@ -27,7 +35,9 @@
 
 ### 公网与 GitHub Pages
 
-[GitHub-Pages.zip](release/GitHub-Pages.zip) 内有完整独立的 `index.html` 和 `.nojekyll`。本项目的源码仓库与网页部署独立管理。
+[GitHub-Pages.zip](release/GitHub-Pages.zip) 内有完整独立的 `index.html` 和 `.nojekyll`。[线上版本](https://sunguangyu55.github.io/midnight-billiards/)使用[独立发布仓库](https://github.com/sunguangyu55/midnight-billiards) 的 `main` 分支根目录，源码保持私有。发布时仅提交 `release/GitHub-Pages/` 里的这两个文件。更新源码后需重新构建并更新发布仓库。
+
+自行部署副本时按以下步骤操作。
 
 1. 在独立仓库的发布分支根目录放入解压后的两个文件。避开存放源码的目录，源码根目录下的 `index.html` 是开发入口。
 2. 在仓库 **Settings → Pages → Build and deployment** 选择 **Deploy from a branch**，选发布分支和 **/(root)**，保存。详见 [GitHub Pages 发布源配置](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)。
