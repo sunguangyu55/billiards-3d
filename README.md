@@ -35,7 +35,7 @@
 
 ### 公网与 GitHub Pages
 
-[GitHub-Pages.zip](release/GitHub-Pages.zip) 内有完整独立的 `index.html` 和 `.nojekyll`。[线上版本](https://sunguangyu55.github.io/midnight-billiards/)使用[独立发布仓库](https://github.com/sunguangyu55/midnight-billiards) 的 `main` 分支根目录，源码保持私有。发布时仅提交 `release/GitHub-Pages/` 里的这两个文件。更新源码后需重新构建并更新发布仓库。
+[GitHub-Pages.zip](release/GitHub-Pages.zip) 内有完整独立的 `index.html` 和 `.nojekyll`。[游戏源码](https://github.com/sunguangyu55/billiards-3d)和[网页发布仓库](https://github.com/sunguangyu55/midnight-billiards)均已公开。[线上游戏](https://sunguangyu55.github.io/midnight-billiards/)从网页发布仓库的 `main` 分支根目录部署。发布时仅提交 `release/GitHub-Pages/` 里的这两个文件。更新源码后需重新构建并更新发布仓库。
 
 自行部署副本时按以下步骤操作。
 
