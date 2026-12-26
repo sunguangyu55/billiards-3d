@@ -1,0 +1,37 @@
+{
+  "name": "midnight-billiards",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "check": "tsc --noEmit",
+    "test": "node --test test/*.test.mjs",
+    "build": "npm run check && vite build",
+    "start": "node server.mjs",
+    "lan": "npm run build && npm start",
+    "stress": "node scripts/stress.mjs",
+    "release": "npm run build && node scripts/release.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/manrope": "^6.0.0",
+    "@fontsource-variable/oxanium": "^6.0.0",
+    "lucide": "^1.96.0",
+    "peerjs": "^1.5.5",
+    "qrcode": "^1.5.4",
+    "three": "^0.188.0",
+    "ws": "^8.23.4"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/qrcode": "^1.5.6",
+    "@types/three": "^0.188.0",
+    "fflate": "^0.8.4",
+    "mediabunny": "^1.66.8",
+    "typescript": "^5.9.3",
+    "vite": "^8.4.6"
+  }
+}

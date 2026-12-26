@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="theme-color" content="#080e16">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="description" content="在极夜台球体验多视角 3D 中式八球、斯诺克、九球与美式八球。支持人机、同屏与好友联机。">
+<title>极夜台球 · MIDNIGHT BILLIARDS</title>
+<link rel="icon" href="./emblem.svg" type="image/svg+xml">
+<style>body{margin:0;background:#080f18;color:#f9e5ba;font-family:system-ui}#loader{position:fixed;inset:0;display:grid;place-content:center;justify-items:center;gap:20px;letter-spacing:5px;font-size:11px;font-weight:600;background:radial-gradient(ellipse at center,#103033,#060c15);z-index:30}#loader img{width:72px}#loader i{width:160px;height:2px;background:#243238;overflow:hidden}#loader i:after{content:'';display:block;width:60%;height:100%;background:#ffda93;animation:go 1s infinite ease-in-out alternate}@keyframes go{from{transform:translateX(-60%)}to{transform:translateX(135%)}}</style>
+</head>
+<body>
+<div id="loader"><img src="./emblem.svg" alt="">极夜台球<i></i></div>
+<main id="arena"><canvas id="table" aria-label="3D 台球桌，拖动瞄准，轻点指定方向"></canvas><div id="hud"></div></main>
+<div id="dialog"></div><div id="toast" role="status"></div>
+<script type="module" src="/src/main.ts"></script>
+</body>
+</html>

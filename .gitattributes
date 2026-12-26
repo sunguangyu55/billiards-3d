@@ -1,0 +1,10 @@
+* text=auto
+*.command text eol=lf
+*.cmd text eol=crlf
+*.jpg binary
+*.zip binary
+*.mp4 binary
+*.pdf binary
+release/*.html binary linguist-generated=true
+release/*.zip linguist-generated=true
+release/THIRD-PARTY-NOTICES.txt -text linguist-generated=true

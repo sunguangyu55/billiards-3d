@@ -1,0 +1,13 @@
+node_modules
+dist
+*.log
+.DS_Store
+.env*
+!.env.example
+coverage
+*.tsbuildinfo
+/release/*
+!/release/极夜台球.html
+!/release/GitHub-Pages.zip
+!/release/Midnight-LAN.zip
+!/release/THIRD-PARTY-NOTICES.txt
